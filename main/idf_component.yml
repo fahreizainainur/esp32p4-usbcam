@@ -1,0 +1,6 @@
+dependencies:
+  espressif/esp_wifi_remote: "*"
+  espressif/esp_hosted: "*"
+  # USB Host library. Driver UVC TIDAK diambil dari registry: dipakai salinan
+  # lokal yang sudah ditambal di components/usb_host_uvc (lihat README_PATCH.md)
+  espressif/usb: "^1.6.1"
